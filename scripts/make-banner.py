@@ -26,18 +26,16 @@ tones = ["#ff7a1a", "#ff7a1a", "#ff7a1a", "#ff9a3d"]   # one family of oranges
 
 o = [f'<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}" role="img" aria-label="Nafis Iqbal Neloy, built from LEGO-style bricks">']
 o.append('''<style>
-.b{animation:fly 9s cubic-bezier(.2,.9,.3,1.15) infinite both}
+.b{animation:fly 1.4s cubic-bezier(.2,.9,.3,1.15) both}
 @keyframes fly{
  0%{transform:translate(var(--dx),var(--dy)) rotate(var(--r));opacity:0}
- 4%{opacity:1}
- 16%{transform:translate(0,0) rotate(0);opacity:1}
- 88%{transform:translate(0,0) rotate(0);opacity:1}
- 97%,100%{transform:translate(0,0) rotate(0);opacity:0}
+ 25%{opacity:1}
+ 100%{transform:translate(0,0) rotate(0);opacity:1}
 }
-.sh{animation:shine 9s linear infinite both;fill:#fff}
-@keyframes shine{0%,22%{opacity:0}28%{opacity:.7}36%,100%{opacity:0}}
-.sub{animation:fade 9s ease infinite both;font:600 12px "Courier New",monospace;fill:#9aa3b5;letter-spacing:3px}
-@keyframes fade{0%,26%{opacity:0}36%,86%{opacity:1}96%,100%{opacity:0}}
+.sh{animation:shine 9s linear 1.5s infinite both;fill:#fff}
+@keyframes shine{0%,4%{opacity:0}8%{opacity:.7}14%,100%{opacity:0}}
+.sub{animation:fade .8s ease 1.6s both;font:600 12px "Courier New",monospace;fill:#9aa3b5;letter-spacing:3px}
+@keyframes fade{0%{opacity:0}100%{opacity:1}}
 .cur{animation:blink 1s steps(1) infinite;fill:#ff7a1a}
 @keyframes blink{50%{opacity:0}}
 .sw{animation:swim 16s linear infinite both}
@@ -48,6 +46,7 @@ o.append('''<style>
 @keyframes wag{0%,100%{transform:scaleY(1)}50%{transform:scaleY(.6)}}
 .bub{animation:rise 4s ease-in infinite both}
 @keyframes rise{0%{transform:translateY(0);opacity:0}15%{opacity:.7}100%{transform:translateY(-34px);opacity:0}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}.sh{opacity:0}}
 </style>''')
 o.append(f'<rect width="{W}" height="{H}" rx="12" fill="#161a23"/>')
 o.append(f'<path d="M0 {H-12} H{W} V{H-12} a12 12 0 0 1 -12 12 H12 a12 12 0 0 1 -12 -12z" fill="#2b3140"/>')
@@ -63,10 +62,10 @@ for ci, ch in enumerate(word):
                     x = x0 + (cx + c) * cell; y = y0 + r * cell
                     s = cell - 1
                     dx = rnd.randint(-160, 160); dy = rnd.randint(-120, -40); rot = rnd.randint(-120, 120)
-                    d = round(((cx + c) / cols) * 1.3 + r * 0.03, 2)
+                    d = round(((cx + c) / cols) * 0.6 + r * 0.03, 2)
                     sd = round(((cx + c) / cols) * 0.6 + 0.0, 2)
                     t = rnd.choice(tones)
-                    o.append(f'<g class="b" style="--dx:{dx}px;--dy:{dy}px;--r:{rot}deg;animation-delay:{d}s;transform-box:fill-box;transform-origin:center"><rect x="{x:.1f}" y="{y:.1f}" width="{s}" height="{s}" rx="1.2" fill="{t}"/><rect x="{x:.1f}" y="{y+s-1.6:.1f}" width="{s}" height="1.6" rx=".8" fill="#000" opacity=".22"/><ellipse cx="{x+s/2:.1f}" cy="{y+s/2-.6:.1f}" rx="{s*0.28:.1f}" ry="{s*0.18:.1f}" fill="#fff" opacity=".35"/><rect class="sh" style="animation-delay:{sd}s" x="{x:.1f}" y="{y:.1f}" width="{s}" height="{s}" rx="1.2"/></g>')
+                    o.append(f'<g class="b" style="--dx:{dx}px;--dy:{dy}px;--r:{rot}deg;animation-delay:{d}s;transform-box:fill-box;transform-origin:center"><rect x="{x:.1f}" y="{y:.1f}" width="{s}" height="{s}" rx="1.2" fill="{t}"/><rect x="{x:.1f}" y="{y+s-1.6:.1f}" width="{s}" height="1.6" rx=".8" fill="#000" opacity=".22"/><ellipse cx="{x+s/2:.1f}" cy="{y+s/2-.6:.1f}" rx="{s*0.28:.1f}" ry="{s*0.18:.1f}" fill="#fff" opacity=".35"/><rect class="sh" style="animation-delay:{round(1.5+sd,2)}s" x="{x:.1f}" y="{y:.1f}" width="{s}" height="{s}" rx="1.2"/></g>')
     cx += w + gap
 
 fgrid = ["0000111000","1100111110","1111111111","1100111110","0000111000"]

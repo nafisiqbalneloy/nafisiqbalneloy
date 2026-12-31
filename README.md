@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/nafisiqbalneloy/nafisiqbalneloy/main/assets/lego-banner.svg?v=4" alt="Nafis Iqbal Neloy" width="100%"/>
+  <img src="https://raw.githubusercontent.com/nafisiqbalneloy/nafisiqbalneloy/main/assets/lego-banner.svg?v=5" alt="Nafis Iqbal Neloy" width="100%"/>
 </p>
 
 <p align="center">
@@ -20,44 +20,35 @@ I am interested in AI security, mainly how retrieval-augmented generation (RAG) 
 
 ## Projects
 
+<a href="https://crop-guardian-three.vercel.app"><img src="assets/crop-guardian.png" alt="Three phone screens of Crop Guardian: choosing a crop, both checks agreeing on late blight, and the two checks disagreeing" width="100%"/></a>
+
+**[Crop Guardian](https://github.com/nafisiqbalneloy/crop-guardian)** · [live](https://crop-guardian-three.vercel.app)<br/>
+Hackathon team project for farmers in Bangladesh, in Bangla and English. Two AI checks look at a leaf photo separately. When they disagree, the app shows both answers and says so.<br/>
+<sub>Python · FastAPI · PyTorch · ONNX · Gemini · React</sub>
+
 <table>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/nafisiqbalneloy/crop-guardian"><b>Crop Guardian</b></a><br/>
-      Hackathon team project. Diagnoses crop disease from a leaf photo for farmers in Bangladesh: two AI models check each other, and RAG backs up the advice.<br/>
-      <sub>Python · FastAPI · PyTorch · ONNX · Gemini · React</sub>
+      <a href="https://gaanbaksho.vercel.app"><img src="assets/gaanbaksho.gif" alt="Flipping through records in a Gaanbaksho box and playing one on the turntable" width="100%"/></a><br/>
+      <a href="https://github.com/nafisiqbalneloy/gaanbaksho"><b>গানবাক্স (Gaanbaksho)</b></a> · <a href="https://gaanbaksho.vercel.app">live</a><br/>
+      Share your box, and friends anonymously drop in songs with the story behind each one. You play them on a turntable.<br/>
+      <sub>JavaScript · Node.js · PostgreSQL</sub>
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/nafisiqbalneloy/gaanbaksho"><b>গানবাক্স (Gaanbaksho)</b></a> (<a href="https://gaanbaksho.vercel.app">live</a>)<br/>
-      Make a box, share its link, and friends anonymously drop in songs with the story behind each one. You play them on a turntable.<br/>
-      <sub>JavaScript · Node.js · PostgreSQL · Vercel</sub>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://github.com/nafisiqbalneloy/Garbage-Classification-Using-Deep-Learning"><b>Garbage Classification</b></a><br/>
-      Image classifier that sorts waste into 10 classes, 94% accurate on the test set, with a Gradio demo.<br/>
-      <sub>Python · PyTorch · EfficientNet-B6</sub>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://github.com/nafisiqbalneloy/miniverse"><b>MiniVerse</b></a> (<a href="https://miniverse-cases.vercel.app">live</a>)<br/>
-      Glass cases for minifigure collectors: upload a photo, the background goes away, and the figure stands in your case.<br/>
+      <a href="https://miniverse-cases.vercel.app"><img src="assets/miniverse.webp" alt="A MiniVerse glass case with ten minifigures standing in front of a night city" width="100%"/></a><br/>
+      <a href="https://github.com/nafisiqbalneloy/miniverse"><b>MiniVerse</b></a> · <a href="https://miniverse-cases.vercel.app">live</a><br/>
+      Glass cases for minifigure collectors. Upload a photo, the background goes away, and the figure stands in your case.<br/>
       <sub>Next.js · TypeScript · PostgreSQL</sub>
     </td>
   </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://github.com/nafisiqbalneloy/CampusCruise"><b>CampusCruise</b></a><br/>
-      Bike ride-sharing app for UIU students: accounts, ride matching, fare chat, admin dashboard.<br/>
-      <sub>Node.js · SQLite · JavaScript</sub>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://github.com/nafisiqbalneloy/meteor-dodge"><b>Meteor Dodge</b></a> (<a href="https://nafisiqbalneloy.github.io/meteor-dodge/">play</a>)<br/>
-      A small retro space arcade game that runs in the browser, on PC and phone.<br/>
-      <sub>JavaScript · HTML · CSS</sub>
-    </td>
-  </tr>
 </table>
+
+**Also built**
+
+- [Garbage Classification](https://github.com/nafisiqbalneloy/Garbage-Classification-Using-Deep-Learning): sorts waste photos into 10 classes, 94% accurate on the test set. PyTorch, EfficientNet-B6.
+- [CampusCruise](https://github.com/nafisiqbalneloy/CampusCruise): bike ride-sharing for UIU students, with ride matching and fare chat. Node.js, SQLite.
+- [Meteor Dodge](https://github.com/nafisiqbalneloy/meteor-dodge): a retro space arcade game for the browser. [Play it](https://nafisiqbalneloy.github.io/meteor-dodge/).
+- [TravelConnectBD](https://github.com/LtGhost-SAS/TravelConnectBD): a teammate's travel platform for Bangladesh that I contribute to through pull requests. .NET.
 
 ## Work and study
 
@@ -67,8 +58,8 @@ I am interested in AI security, mainly how retrieval-augmented generation (RAG) 
 
 ## Skills
 
-<p>
-  <img src="https://skillicons.dev/icons?i=python,pytorch,cpp,java,js,nodejs,express,flask,spring,mysql,postgres,git,github,vscode,figma&theme=dark&perline=15" alt="Python, PyTorch, C++, Java, JavaScript, Node.js, Express, Flask, Spring Boot, MySQL, PostgreSQL, Git, GitHub, VS Code, Figma" height="40"/>
+<p align="center">
+  <img src="assets/skills.svg" alt="AI and ML: PyTorch, ONNX, RAG, Gemini API, Gradio. Languages: Python, Java, C++, JavaScript, TypeScript. Backend: Node.js, Express, FastAPI, Flask, Spring Boot. Frontend: React, Next.js, Tailwind CSS. Data and tools: PostgreSQL, MySQL, SQLite, Git, Figma." width="100%"/>
 </p>
 
 ## Contributions
