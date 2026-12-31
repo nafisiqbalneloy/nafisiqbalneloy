@@ -25,7 +25,7 @@ I am interested in AI security, mainly how retrieval-augmented generation (RAG) 
     <td width="50%" valign="top">
       <a href="https://github.com/nafisiqbalneloy/crop-guardian"><b>Crop Guardian</b></a><br/>
       Hackathon team project. Diagnoses crop disease from a leaf photo for farmers in Bangladesh: two AI models check each other, and RAG backs up the advice.<br/>
-      <sub>Python · FastAPI · PyTorch · Gemini · ChromaDB · React</sub>
+      <sub>Python · FastAPI · PyTorch · ONNX · Gemini · React</sub>
     </td>
     <td width="50%" valign="top">
       <a href="https://github.com/nafisiqbalneloy/gaanbaksho"><b>গানবাক্স (Gaanbaksho)</b></a> (<a href="https://gaanbaksho.vercel.app">live</a>)<br/>
