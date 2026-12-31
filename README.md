@@ -23,33 +23,38 @@ I am interested in AI security, mainly how retrieval-augmented generation (RAG) 
 <table>
   <tr>
     <td width="50%" valign="top">
+      <a href="https://github.com/nafisiqbalneloy/crop-guardian"><b>Crop Guardian</b></a><br/>
+      Hackathon team project. Diagnoses crop disease from a leaf photo for farmers in Bangladesh: two AI models check each other, and RAG backs up the advice.<br/>
+      <sub>Python · FastAPI · PyTorch · Gemini · ChromaDB · React</sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/nafisiqbalneloy/gaanbaksho"><b>গানবাক্স (Gaanbaksho)</b></a> (<a href="https://gaanbaksho.vercel.app">live</a>)<br/>
+      Make a box, share its link, and friends anonymously drop in songs with the story behind each one. You play them on a turntable.<br/>
+      <sub>JavaScript · Node.js · PostgreSQL · Vercel</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
       <a href="https://github.com/nafisiqbalneloy/Garbage-Classification-Using-Deep-Learning"><b>Garbage Classification</b></a><br/>
-      Image classifier that sorts waste into 10 classes, with a Gradio demo.<br/>
+      Image classifier that sorts waste into 10 classes, 94% accurate on the test set, with a Gradio demo.<br/>
       <sub>Python · PyTorch · EfficientNet-B6</sub>
     </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/nafisiqbalneloy/miniverse"><b>MiniVerse</b></a> (<a href="https://miniverse-cases.vercel.app">live</a>)<br/>
+      Glass cases for minifigure collectors: upload a photo, the background goes away, and the figure stands in your case.<br/>
+      <sub>Next.js · TypeScript · PostgreSQL</sub>
+    </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <a href="https://github.com/nafisiqbalneloy/CampusCruise"><b>CampusCruise</b></a><br/>
       Bike ride-sharing app for UIU students: accounts, ride matching, fare chat, admin dashboard.<br/>
       <sub>Node.js · SQLite · JavaScript</sub>
     </td>
-  </tr>
-  <tr>
     <td width="50%" valign="top">
       <a href="https://github.com/nafisiqbalneloy/meteor-dodge"><b>Meteor Dodge</b></a> (<a href="https://nafisiqbalneloy.github.io/meteor-dodge/">play</a>)<br/>
       A small retro space arcade game that runs in the browser, on PC and phone.<br/>
       <sub>JavaScript · HTML · CSS</sub>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://github.com/nafisiqbalneloy/CropVerse"><b>CropVerse</b></a><br/>
-      Farmer-to-buyer marketplace with crop listings, chat, disease reporting and price trends.<br/>
-      <sub>Node.js · Express · MySQL</sub>
-    </td>
-  </tr>
-  <tr>
-    <td colspan="2" valign="top">
-      <a href="https://github.com/nafisiqbalneloy/nafisiqbalneloy.github.io"><b>Portfolio website</b></a><br/>
-      My personal site: projects, experience and education.<br/>
-      <sub>HTML · CSS · JavaScript</sub>
     </td>
   </tr>
 </table>
