@@ -35,7 +35,7 @@ I am interested in AI security, mainly how retrieval-augmented generation (RAG) 
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/nafisiqbalneloy/Garbage-Classification-Using-Deep-Learning"><b>Garbage Classification</b></a> (<a href="https://garbage-classification-neloy.vercel.app">live</a>)<br/>
+      <a href="https://github.com/nafisiqbalneloy/Garbage-Classification-Using-Deep-Learning"><b>Garbage Classification</b></a> (<a href="https://which-bin-does-it-go-in.vercel.app">live</a>)<br/>
       Take a photo of a piece of waste and see which of ten bins it goes in. 94% accurate on the test set.<br/>
       <sub>Python · PyTorch · EfficientNet-B6 · ONNX</sub>
     </td>
