@@ -61,14 +61,14 @@ I am interested in AI security, mainly how retrieval-augmented generation (RAG) 
 
 ## Work and study
 
-- 💼 **Software Sales Executive**, [Intelio Labs](https://inteliolabs.com/) (software startup, remote), since November 2026
-- 🎓 **B.Sc. in CSE**, United International University, since 2023
-- 🎯 **Next:** moving towards AI engineering, learning more about RAG and applied ML
+- **Software Sales Executive**, [Intelio Labs](https://inteliolabs.com/) (software startup, remote), since November 2026
+- **B.Sc. in CSE**, United International University, since 2023
+- **Next:** moving towards AI engineering, learning more about RAG and applied ML
 
 ## Skills
 
 <p>
-  <img src="https://skillicons.dev/icons?i=python,pytorch,cpp,java,js,nodejs,express,flask,spring,mysql,postgres,git,github,vscode,figma&theme=dark&perline=15" alt="Python, PyTorch, C++, Java, JavaScript, Node.js, Express, Flask, Spring Boot, MySQL, PostgreSQL, Git, GitHub, VS Code, Figma" height="40"/>
+  <img src="https://skillicons.dev/icons?i=python,cpp,c,java,js,ts,cs,html,css,pytorch,sklearn,react,nextjs,tailwind,vite,nodejs,express,fastapi,flask,django,spring,dotnet,postgres,mysql,sqlite,vercel,git,github,vscode,figma&theme=dark&perline=15" alt="Python, C++, C, Java, JavaScript, TypeScript, C#, HTML, CSS, PyTorch, scikit-learn, React, Next.js, Tailwind CSS, Vite, Node.js, Express, FastAPI, Flask, Django, Spring Boot, .NET, PostgreSQL, MySQL, SQLite, Vercel, Git, GitHub, VS Code, Figma"/>
 </p>
 
 ## Contributions
