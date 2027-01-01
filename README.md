@@ -47,9 +47,9 @@ I am interested in AI security, mainly how retrieval-augmented generation (RAG) 
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/nafisiqbalneloy/CampusCruise"><b>CampusCruise</b></a><br/>
+      <a href="https://github.com/nafisiqbalneloy/CampusCruise"><b>CampusCruise</b></a> (<a href="https://campuscruise-ten.vercel.app">live</a>)<br/>
       Bike ride-sharing app for UIU students: accounts, ride matching, fare chat, admin dashboard.<br/>
-      <sub>Node.js · SQLite · JavaScript</sub>
+      <sub>Node.js · PostgreSQL · JavaScript</sub>
     </td>
     <td width="50%" valign="top">
       <a href="https://github.com/nafisiqbalneloy/meteor-dodge"><b>Meteor Dodge</b></a> (<a href="https://nafisiqbalneloy.github.io/meteor-dodge/">play</a>)<br/>
