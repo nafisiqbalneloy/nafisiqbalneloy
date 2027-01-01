@@ -28,28 +28,28 @@ I am interested in AI security, mainly how retrieval-augmented generation (RAG) 
       <sub>Python · FastAPI · PyTorch · ONNX · Gemini · React</sub>
     </td>
     <td width="50%" valign="top">
+      <a href="https://github.com/nafisiqbalneloy/CampusCruise"><b>CampusCruise</b></a> (<a href="https://campuscruise-ten.vercel.app">live</a>)<br/>
+      Bike ride-sharing app for UIU students: real map, live bike tracking, fare chat, admin dashboard.<br/>
+      <sub>Next.js · React · TypeScript · Tailwind · PostgreSQL</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
       <a href="https://github.com/nafisiqbalneloy/gaanbaksho"><b>গানবাক্স (Gaanbaksho)</b></a> (<a href="https://gaanbaksho.vercel.app">live</a>)<br/>
       Make a box, share its link, and friends anonymously drop in songs with the story behind each one. You play them on a turntable.<br/>
       <sub>JavaScript · Node.js · PostgreSQL · Vercel</sub>
     </td>
-  </tr>
-  <tr>
     <td width="50%" valign="top">
       <a href="https://github.com/nafisiqbalneloy/Garbage-Classification-Using-Deep-Learning"><b>Garbage Classification</b></a> (<a href="https://which-bin-does-it-go-in.vercel.app">live</a>)<br/>
       Take a photo of a piece of waste and see which of ten bins it goes in. 94% accurate on the test set.<br/>
       <sub>Python · PyTorch · EfficientNet-B6 · ONNX</sub>
     </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <a href="https://github.com/nafisiqbalneloy/miniverse"><b>MiniVerse</b></a> (<a href="https://miniverse-cases.vercel.app">live</a>)<br/>
       Glass cases for minifigure collectors: upload a photo, the background goes away, and the figure stands in your case.<br/>
       <sub>Next.js · TypeScript · PostgreSQL</sub>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://github.com/nafisiqbalneloy/CampusCruise"><b>CampusCruise</b></a> (<a href="https://campuscruise-ten.vercel.app">live</a>)<br/>
-      Bike ride-sharing app for UIU students: real map, live bike tracking, fare chat, admin dashboard.<br/>
-      <sub>Next.js · React · TypeScript · Tailwind · PostgreSQL</sub>
     </td>
     <td width="50%" valign="top">
       <a href="https://github.com/nafisiqbalneloy/meteor-dodge"><b>Meteor Dodge</b></a> (<a href="https://nafisiqbalneloy.github.io/meteor-dodge/">play</a>)<br/>
